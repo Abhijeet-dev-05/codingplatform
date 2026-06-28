@@ -9,7 +9,3 @@ async function main() {
 }
 
 module.exports = main;
-    await mongoose.connect(uri);
-}
-
-module.exports = main;
