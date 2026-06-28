@@ -40,17 +40,25 @@ app.use("/dashboard", userDashboardRouter);
 app.use("/code-review", codeReviewRouter);
 app.use("/review", spacedRepetitionRouter);
 
-const IntializeConnection = async () => {
+const initializeConnections = async () => {
   try {
     await Promise.all([main(), redisClient.connect()]);
     console.log("DB Connected");
-    app.listen(process.env.PORT || 3000, () => {
-      console.log("Server started on port", process.env.PORT);
-    });
   } catch (error) {
-    console.log("Error ocuured :" + error);
+    console.log("Error occurred :" + error);
+    throw error;
   }
+};
+
+module.exports = { app, initializeConnections };
+
+if (require.main === module) {
+  (async () => {
+    await initializeConnections();
+    app.listen(process.env.PORT || 3000, () => {
+      console.log("Server started on port", process.env.PORT || 3000);
+    });
+  })();
 }
-IntializeConnection();
 
 
