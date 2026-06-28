@@ -1,0 +1,220 @@
+.sorting-category-page {
+  min-height: 100vh;
+  background: #0d0d14;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Particles */
+.sorting-category-page .particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sorting-category-page .particle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.12;
+  animation: floatParticle 20s infinite ease-in-out;
+}
+
+.sorting-category-page .p1 {
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, #ff6b9d, transparent);
+  top: -80px;
+  right: -80px;
+}
+
+.sorting-category-page .p2 {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, #00e5cc, transparent);
+  bottom: 15%;
+  left: -60px;
+  animation-delay: -7s;
+}
+
+.sorting-category-page .p3 {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, #a78bfa, transparent);
+  top: 40%;
+  right: 10%;
+  animation-delay: -12s;
+}
+
+@keyframes floatParticle {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-25px) rotate(5deg); }
+}
+
+/* Header */
+.category-header {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.back-link {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #a0a0c0;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid rgba(255, 107, 157, 0.3);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.back-link:hover {
+  color: #ff6b9d;
+  background: rgba(255, 107, 157, 0.1);
+}
+
+.header-content {
+  padding-top: 1rem;
+}
+
+.header-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.header-title {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ff6b9d, #c44569);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 0.75rem 0;
+}
+
+.header-desc {
+  color: #a0a0c0;
+  font-size: 1.15rem;
+  max-width: 450px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Algorithm Grid */
+.algo-grid {
+  position: relative;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.algo-card {
+  background: rgba(13, 13, 20, 0.95);
+  border: 1px solid rgba(255, 107, 157, 0.2);
+  border-radius: 16px;
+  padding: 1.75rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.algo-card:hover:not(.coming-soon) {
+  transform: translateY(-5px);
+  border-color: #ff6b9d;
+  box-shadow: 0 12px 40px rgba(255, 107, 157, 0.2);
+}
+
+.algo-card.coming-soon {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.algo-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.algo-name {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.algo-desc {
+  color: #a0a0c0;
+  font-size: 0.95rem;
+  margin: 0 0 1.25rem 0;
+  line-height: 1.5;
+}
+
+.algo-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.complexity-badge {
+  background: rgba(0, 229, 204, 0.15);
+  color: #00e5cc;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.soon-tag {
+  background: rgba(255, 217, 61, 0.2);
+  color: #ffd93d;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.try-btn {
+  margin-top: 1.25rem;
+  background: linear-gradient(135deg, #ff6b9d, #c44569);
+  color: white;
+  padding: 0.7rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.algo-card:hover:not(.coming-soon) .try-btn {
+  box-shadow: 0 4px 16px rgba(255, 107, 157, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sorting-category-page {
+    padding: 1rem;
+  }
+  
+  .header-title {
+    font-size: 2.25rem;
+  }
+  
+  .back-link {
+    position: static;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+  }
+  
+  .algo-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,156 @@
+.tutor-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.tutor-modal {
+  background: linear-gradient(145deg, #1a1a2e, #16162d);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 16px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(167, 139, 250, 0.1);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.tutor-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+  background: rgba(167, 139, 250, 0.05);
+}
+
+.tutor-icon {
+  font-size: 1.5rem;
+}
+
+.tutor-title {
+  flex: 1;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #a78bfa, #c4b5fd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tutor-close {
+  background: none;
+  border: none;
+  color: #6a6a8a;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.tutor-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.tutor-content {
+  padding: 1.5rem;
+  overflow-y: auto;
+  max-height: 50vh;
+}
+
+.explanation-title {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+.explanation-text {
+  color: #b0b0c8;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.explanation-text p {
+  margin: 0.5rem 0;
+}
+
+.explanation-text p:empty {
+  height: 0.5rem;
+}
+
+.tips-section {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: rgba(0, 229, 204, 0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 229, 204, 0.2);
+}
+
+.tips-section h4 {
+  color: #00e5cc;
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.tips-section ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.tips-section li {
+  color: #a0c0b8;
+  font-size: 0.9rem;
+  margin: 0.4rem 0;
+}
+
+.tutor-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(167, 139, 250, 0.2);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tutor-close-btn {
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  border: none;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tutor-close-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(167, 139, 250, 0.4);
+}

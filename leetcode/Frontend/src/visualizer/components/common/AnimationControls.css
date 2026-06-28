@@ -1,0 +1,171 @@
+/* Animation Controls - Premium Design */
+
+.animation-controls {
+  background: rgba(10, 10, 15, 0.9);
+  border: 1px solid rgba(255, 107, 157, 0.12);
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Main Controls Row */
+.controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: center !important;
+  gap: 0.85rem !important;
+  width: 100%;
+}
+
+.control-btn {
+  background: rgba(255, 107, 157, 0.08);
+  border: 1px solid rgba(255, 107, 157, 0.2);
+  border-radius: 12px;
+  color: #ff6b9d;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.control-btn:hover:not(:disabled) {
+  background: rgba(255, 107, 157, 0.15);
+  transform: scale(1.05);
+  box-shadow: 0 0 14px rgba(255, 107, 157, 0.25);
+}
+
+.control-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.play-btn {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #ff6b9d, #c44569);
+  border: none;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+}
+
+.play-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ff7eab, #d15673);
+  box-shadow: 0 6px 22px rgba(255, 107, 157, 0.45);
+  transform: scale(1.05);
+}
+
+.reset-btn {
+  background: rgba(0, 229, 204, 0.08);
+  border-color: rgba(0, 229, 204, 0.2);
+  color: #00e5cc;
+}
+
+.reset-btn:hover:not(:disabled) {
+  background: rgba(0, 229, 204, 0.15);
+  box-shadow: 0 0 14px rgba(0, 229, 204, 0.25);
+}
+
+/* Progress Section */
+.progress-section {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.step-counter {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  min-width: 90px;
+  font-weight: 500;
+}
+
+.progress-slider {
+  flex: 1;
+  height: 5px;
+  -webkit-appearance: none;
+  background: rgba(255, 107, 157, 0.15);
+  border-radius: 3px;
+  outline: none;
+}
+
+.progress-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #ff6b9d;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(255, 107, 157, 0.45);
+  transition: transform 0.2s;
+}
+
+.progress-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+/* Speed Section */
+.speed-section {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.speed-label {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+  min-width: 70px;
+  font-weight: 500;
+}
+
+.speed-buttons {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.speed-btn {
+  background: rgba(147, 51, 234, 0.08);
+  border: 1px solid rgba(147, 51, 234, 0.2);
+  border-radius: 8px;
+  color: #a78bfa;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.speed-btn:hover {
+  background: rgba(147, 51, 234, 0.15);
+}
+
+.speed-btn.active {
+  background: linear-gradient(135deg, #9333ea, #7c3aed);
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 0 10px rgba(147, 51, 234, 0.35);
+}
+
+@media (max-width: 640px) {
+  .animation-controls {
+    padding: 1rem;
+  }
+  
+  .speed-section {
+    flex-wrap: wrap;
+  }
+  
+  .control-btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .play-btn {
+    width: 50px;
+    height: 50px;
+  }
+}

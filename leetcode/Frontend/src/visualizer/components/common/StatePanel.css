@@ -1,0 +1,92 @@
+.state-panel {
+  background: rgba(13, 13, 20, 0.95);
+  border: 1px solid rgba(0, 229, 204, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.state-panel-title {
+  background: linear-gradient(135deg, rgba(0, 229, 204, 0.2), rgba(0, 229, 204, 0.1));
+  color: #00e5cc;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 1rem 1.25rem;
+  margin: 0;
+  border-bottom: 1px solid rgba(0, 229, 204, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.state-panel-title::before {
+  content: '📊';
+  font-size: 0.9rem;
+}
+
+.state-message {
+  background: rgba(255, 107, 157, 0.1);
+  border-left: 3px solid #ff6b9d;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.message-icon {
+  font-size: 1rem;
+}
+
+.message-text {
+  color: #e0e0e0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.state-grid {
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.state-item {
+  background: rgba(30, 30, 45, 0.5);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.state-item.wide {
+  grid-column: span 2;
+}
+
+.state-label {
+  color: #6a6a8a;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.state-value {
+  font-family: 'Fira Code', monospace;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.state-value.pink { color: #ff6b9d; }
+.state-value.teal { color: #00e5cc; }
+.state-value.yellow { color: #ffd93d; }
+.state-value.green { color: #22c55e; }
+.state-value.purple { color: #a78bfa; }
+
+@media (max-width: 640px) {
+  .state-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .state-item.wide {
+    grid-column: span 1;
+  }
+}
